@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+config/db.php
+
+*.log
+
+storage/backups/
+storage/.backup-key
+storage/automatic-backup.lock
+database/*.sql
